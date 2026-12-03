@@ -68,7 +68,7 @@ const CHECK_SECS = [
     { name: "DNS Leak Test", url: "https://dnsleaktest.com/", desc: "检测 DNS 是否泄漏，确认代理是否真正生效" } ] },
   { title: "网络诊断", items: [
     { name: "Ping.pe", url: "https://ping.pe/", desc: "全球多节点 Ping，判断 IP 是否被墙" },
-    { name: "路由追踪", url: "https://tools.ipip.net/traceroute.php", desc: "追踪数据包路径，分析网络延迟" } ] },
+    { name: "ip检测合集", url: "https://www.itdog.cn", desc: "多种功能集合的网站" } ] },
   { title: "情报 & 资产搜索", items: [
     { name: "FOFA", url: "https://fofa.info", desc: "网络空间资产搜索引擎" },
     { name: "Shodan 国家搜索", url: "https://www.shodan.io/search/facet?facet=isp&query=http.html%3Aassets%2Fqs%2Fqs.min.js+country%3A", desc: "按国家查询 ISP / 在线资产，URL 末尾填入国家代码（如 CN / US）" },
