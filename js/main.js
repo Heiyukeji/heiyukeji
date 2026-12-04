@@ -14,7 +14,7 @@ const TOOLS = [
   { k: "cmd", t: "一键命令", sub: "6 个面板，粘贴就装", c: "157,124,255", lg: "real/3xui.png" },
   { k: "check", t: "环境与 IP 检测", sub: "纯净度、泄漏、路由", c: "52,211,153", lg: "tools/ipinfo.io.png" },
   { k: "qr", t: "代理转换工具箱", sub: "多协议链接 + 二维码相互转换生成器 · 纯本地运行不联网", c: "244,114,182", lg: "real/shadowrocket.png" },
-  { k: "dl", t: "节点工具下载", sub: "客户端、SSH 工具", c: "91,140,255", lg: "real/karing.png" },
+  { k: "dl", t: "节点工具下载", sub: "客户端", c: "91,140,255", lg: "real/karing.png" },
   { k: "speed", t: "测速工具", sub: "延迟、带宽、节点质量", c: "56,189,248", lg: "tools/speedtest.net.png" },
   { k: "rd", t: "域名优选", sub: "Reality 目标域名测速", c: "167,139,250", lg: "real/xray.png" },
   { k: "doc", t: "代理技术文档", sub: "协议原理与搭建手册", c: "148,163,184", u: "https://xtls.github.io/", lg: "real/xray.png" },
