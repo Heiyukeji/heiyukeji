@@ -11,7 +11,7 @@ const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g,
         下载 karing / 测速 Speedtest / 域名优选 Xray / 文档 黑彧站标） ── */
 const TOOLS = [
   { k: "node", t: "免费节点", sub: "长期更新免费vpn", c: "255,196,92", lg: "real/v2ray.png" },
-  { k: "cmd", t: "一键命令", sub: "7 个面板，粘贴就装", c: "157,124,255", lg: "real/3xui.png" },
+  { k: "cmd", t: "一键命令", sub: "6 个面板，粘贴就装", c: "157,124,255", lg: "real/3xui.png" },
   { k: "check", t: "环境与 IP 检测", sub: "纯净度、泄漏、路由", c: "52,211,153", lg: "tools/ipinfo.io.png" },
   { k: "qr", t: "代理转换工具箱", sub: "多协议链接 + 二维码相互转换生成器 · 纯本地运行不联网", c: "244,114,182", lg: "real/shadowrocket.png" },
   { k: "dl", t: "节点工具下载", sub: "客户端、SSH 工具", c: "91,140,255", lg: "real/karing.png" },
@@ -43,9 +43,6 @@ const CMDS = [
     cmd: "XUI_AUTO=1 bash <(curl -Ls https://raw.githubusercontent.com/Heiyukeji/3x-ui/main/install.sh)" },
   { name: "一键搭建面板", badge: "Aurora · Panel", desc: "多协议共存，一键搭建，无需配置，可中转，可指纹浏览器",
     cmd: "bash <(curl -fsSL https://www.geto.im/oneclick/install.sh)" },
-  { name: "TMS 面板", badge: "Xray · Panel", desc: "流量转发管理面板，多机集中监控与调度",
-    github: "https://github.com/Heiyukeji/Tms",
-    cmd: "curl -L https://raw.githubusercontent.com/Heiyukeji/Tms/main/panel_install.sh -o panel_install.sh && chmod +x panel_install.sh && ./panel_install.sh)" },
   { name: "S-UI 面板", badge: "Sing-box · Panel", desc: "Sing-box 可视化管理面板，支持多协议节点",
     github: "https://github.com/Heiyukeji/s-ui",
     cmd: "SUI_AUTO=1 bash <(curl -Ls https://raw.githubusercontent.com/Heiyukeji/s-ui/main/install.sh)" },
