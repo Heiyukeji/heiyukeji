@@ -197,7 +197,7 @@ button{font:inherit}
 .sec{padding:0 0 54px}
 
 /* ── 三栏面板 ── */
-.tri{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.tri{display:grid;grid-template-columns:minmax(0,1fr);gap:15px}
 .panel{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:19px 20px}
 .panel .sec-h{margin-bottom:11px}
 .panel .sec-h h2{font-size:18px}
